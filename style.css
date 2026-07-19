@@ -1,0 +1,391 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    background-image: linear-gradient(rgba(245, 172, 37, 0.559), rgba(209, 119, 63, 0.48)), url('bg-img.png');
+    background-position: center;
+    background-size: cover;
+    min-height: 95vh;
+    width: 100%;
+    padding-top: 5px;
+}
+
+.header {
+    width: 88.5%;
+    height: 100px;
+    margin-left: 5%;
+    border-width: 2px;
+    margin-top: 20px;
+    position: absolute;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul li {
+    list-style-type: none;
+    margin-top: 32px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    padding: 0 20px 0 20px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.35s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav ul li a:hover {
+    color: rgb(187, 126, 11);
+    font-size: 27px;
+}
+
+.center-content {
+    position: relative;
+    margin-left: 30%;
+    margin-top: 320px;
+    padding-bottom: 35px;
+}
+
+.center-content h1 {
+    color: #ffffff;
+    font-size: 55px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 6.5px;
+    margin-left: -35px;
+    font-weight: 650;
+}
+
+.center-content p {
+    margin-left: 140px;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 240;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.inputs {
+    display: flex;
+    margin-left: 150px;
+}
+
+.EmailInput {
+    padding: 15px 50px 15px 50px;
+    border-top-left-radius: 23px;
+    border-bottom-left-radius: 23px;
+    text-align: center;
+    border-width: 0;
+}
+
+.inputButton {
+    border-left: none;
+    background-color: darkorange;
+    color: #ffffff;
+    padding-right: 15px;
+    padding-left: 15px;
+    text-align: center;
+    border-width: 0;
+    cursor: pointer;
+    border-top-right-radius: 23px;
+    border-bottom-right-radius: 23px;
+}
+
+/*-------------------------------------------
+section completed
+---------------------------------------------*/
+
+.features {
+    padding: 35px 0;
+}
+
+.Mini-cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 300px;
+    background-color: rgb(224, 224, 224);
+}
+
+.card {
+    background: rgb(224, 224, 224);
+    border-radius: 10px;
+    padding: 30px;
+    width: 250px;
+    text-align: justify;
+}
+
+.card #icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: lightcoral;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 25px;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+/*-------------------------------------
+
+ SECTION COMPLETED 
+
+ -------------------------------------*/
+
+
+.projects{
+    width:100%;
+    padding:60px 0;
+}
+
+.sec-h2{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+.sec-p{
+    text-align:center;
+    color:gray;
+    margin-bottom:40px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3 , 1fr);
+    gap:20px;
+    width:90%;
+    margin:auto;
+}
+
+.project-card{
+    position:relative;
+}
+
+.project-card img{
+    width:100%;
+    height:250px;
+    display: block;
+}
+
+.overlay{
+    position:absolute;
+    bottom:15px;
+    left:15px;
+    color:white;
+}
+
+.overlay h3{
+    font-size:26px;
+    margin-bottom:5px;
+}
+
+.overlay p{
+    font-size:14px;
+}
+
+/*============================
+SECTION COMPLETED
+=============================*/
+
+.rev-sec{
+    width:100%;
+    min-height:650px;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.682),rgba(0, 0, 0, 0.583)),url("SECTION-REV-BG.avif");
+    background-size:cover;
+    background-position:center;
+    padding:70px 0;
+}
+
+.rev-sec h2{
+    text-align:center;
+    color:#ffffff;
+    font-size:45px;
+    margin-bottom:70px;
+}
+
+.comment-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+}
+
+.comment-box{
+    width:30%;
+}
+
+.comment-card{
+    background:white;
+    padding:25px;
+    position:relative;
+}
+
+.comment-card::after{
+    content: "";
+    position: absolute;
+    bottom: -15px;
+    left: 40px;      
+    width: 0;
+    height: 0;
+
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 15px solid white;
+}
+
+
+#com-icon{
+    position:absolute;
+    top:-18px;
+    left:20px;
+    width:40px;
+    height:40px;
+    background:#ff5a5a;
+    color:white;
+    border-radius:50%;
+    text-align:center;
+    line-height:40px;
+    font-size:18px;
+}
+
+.comment-card p{
+    color:#666;
+    line-height:28px;
+    margin-top:20px;
+}
+
+.comment-box h3{
+    color:white;
+    margin-top:20px;
+    font-size:22px;
+}
+
+.comment-box span{
+    color:#ddd;
+    font-size:14px;
+}
+
+/*===================================
+    SECTION END
+====================================*/
+
+.bolg{
+    width: 100%;
+    height: 960px;
+    background:oldlace;
+}
+.blog-h2{
+     text-align:center;
+    color:#333;
+    font-size:45px;
+    padding-top: 70px;
+}
+.bolg-p{
+    text-align:center;
+    color:gray;
+    margin-bottom:70px;   
+}
+
+.blog-cards{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+}
+
+.B-card{
+    width: 28%;
+    height: auto;
+    background-color: #ffffff;
+}
+
+.B-img{
+    width: 100%;
+    height:270px;
+    margin-bottom: 10px;
+}
+.B-h2{
+    word-spacing: 4.5px;
+    font-family:'Times New Roman';
+    margin: 15px;
+}
+.blog-date{
+    padding: 5px 15px 5px 15px;
+    background-color: orange;
+    display: inline-block;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#B-icon{
+    color: orange;
+    font-size: 23px;
+}
+.msg-num{
+     margin-left: 250px;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.blog-text{
+    margin: 15px;
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 25px;
+    margin-top: 25px;
+    margin-left: 20px;
+    font-weight: 270;
+}
+.blog-btn{
+    background-color: orange;
+    padding: 10px 22px 10px 22px;
+    margin: 25px 0 50px 25px;
+    border-radius: 25px;
+}
+/*=========================================
+    SECTION STARTED
+=========================================*/
+
+.get-started{
+    width: 100%;
+    height: 460px;
+    background-color:rgb(68, 60, 60);
+}
+.started-h2{
+    padding-top: 120px;
+    font-size:42px;
+    color: #ffffff;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.started-p{
+    font-size: 16px;
+    color: #ffffff;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 200;
+    word-spacing: 4px;
+}
+.started-btn{
+    margin-left: 44.2%;
+    margin-top: 70px;
+    padding: 15px 66px 10px 66px;
+    background-color: orange;
+    border-radius: 20px;
+}
